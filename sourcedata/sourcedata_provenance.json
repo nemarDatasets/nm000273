@@ -5,7 +5,7 @@
  "retrieved": "2026-08-13",
  "retrieved_by": "moabb.datasets.Lee2019_SSVEP.data_path()",
  "upstream_cache_root": "/expanse/lustre/scratch/bpinto/temp_project/sourcedata_staging/mne_data/MNE-lee2019-ssvep-data/gigadb-datasets/live/pub/10.5524/100001_101000/100542",
- "license": "CC-BY-4.0",
+ "license": "CC0-1.0",
  "doi": "10.5524/100542",
  "naming": "upstream_filenames_restored",
  "n_files": 108,
