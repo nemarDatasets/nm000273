@@ -1,7 +1,7 @@
 {
   "Name": "OpenBMI SSVEP EEG dataset (Lee et al. 2019)",
   "BIDSVersion": "1.7.0",
-  "License": "CC-BY-4.0",
+  "License": "CC0-1.0",
   "DatasetType": "derivative",
   "Authors": [
     "Min-Ho Lee",
@@ -26,6 +26,6 @@
       "DOI": "10.5524/100542"
     }
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "DatasetDOI": "10.82901/nemar.nm000273"
 }
